@@ -1,1 +1,1 @@
-Welcome to the twitch-tts-gradle wiki!
+[Google-API-Account-Erstellung](https://github.com/cluder/twitch-tts-gradle/wiki/Google-API-Account-Erstellung)
